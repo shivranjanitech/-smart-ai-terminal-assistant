@@ -252,7 +252,7 @@ wheels = [
 [[package]]
 name = "smart-ai-assistant"
 version = "0.1.0"
-source = { editable = "." }
+source = { virtual = "." }
 dependencies = [
     { name = "ollama" },
     { name = "pydantic" },

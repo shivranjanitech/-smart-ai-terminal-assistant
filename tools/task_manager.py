@@ -19,20 +19,6 @@ def load_tasks():
 
     except OSError as error:
         print(f"File error: {error}")
-        return []def load_tasks():
-    if not TASK_FILE.exists():
-        return []
-
-    try:
-        with open(TASK_FILE, "r") as file:
-            return json.load(file)
-
-    except json.JSONDecodeError:
-        print("Warning: Tasks file contains invalid JSON.")
-        return []
-
-    except OSError as error:
-        print(f"File error: {error}")
         return []
 
 
@@ -55,16 +41,14 @@ def add_task(title: str):
     )
 
     tasks.append(new_task.model_dump())
-
     save_tasks(tasks)
 
     return new_task
 
 
 def list_tasks():
-    tasks = load_tasks()
+    return load_tasks()
 
-    return tasks
 
 def complete_task(task_id: int):
     tasks = load_tasks()
@@ -76,6 +60,7 @@ def complete_task(task_id: int):
             return task
 
     return None
+
 
 def delete_task(task_id: int):
     tasks = load_tasks()
@@ -89,5 +74,4 @@ def delete_task(task_id: int):
         return False
 
     save_tasks(updated_tasks)
-
     return True
