@@ -124,25 +124,25 @@ Note: The research feature currently demonstrates asynchronous simulation. It do
 smart-ai-terminal-assistant/
 │
 ├── assistant/
-│   ├── agent.py
-│   ├── ai_service.py
-│   ├── commands.py
-│   ├── core.py
-│   └── models.py
+│   ├── agent.py          # AI agent decision-making and execution
+│   ├── ai_service.py     # Ollama and Llama 3.2 integration
+│   ├── commands.py       # CLI command definitions
+│   ├── core.py           # Core assistant functionality
+│   └── models.py         # Pydantic data models
 │
 ├── tools/
-│   ├── research.py
-│   ├── summarizer.py
-│   └── task_manager.py
+│   ├── research.py       # Research functionality
+│   ├── summarizer.py     # Text summarization
+│   └── task_manager.py   # Task management operations
 │
 ├── data/
-│   └── tasks.json
+│   └── tasks.json        # Persistent task storage
 │
-├── main.py
-├── pyproject.toml
-├── uv.lock
-├── .gitignore
-└── README.md
+├── main.py               # Application entry point
+├── pyproject.toml        # Project configuration and dependencies
+├── uv.lock               # Dependency lockfile
+├── .gitignore            # Files excluded from Git
+└── README.md             # Project documentation
 
 🔮 Future Improvements
 
